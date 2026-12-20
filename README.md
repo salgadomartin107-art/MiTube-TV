@@ -26,3 +26,7 @@ Para actualizar hay que instalar manualmente el APK publicado en Releases.
 Las versiones publicadas estarán disponibles en la sección Releases:
 
 https://github.com/salgadomartin107-art/MiTube-TV/releases
+
+## Créditos
+
+Basado en [TizenTube Cobalt](https://github.com/reisxd/TizenTubeCobalt) de Reis Can (reisxd).
