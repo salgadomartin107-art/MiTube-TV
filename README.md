@@ -13,17 +13,13 @@ El userscript personalizado se encuentra en:
 
 `userscript/userScript.js`
 
-Este archivo incorpora el actualizador de MiTube TV.
+La app lo carga desde jsDelivr (`@main`), así que cambiarlo en este repositorio
+actualiza los textos y menús sin recompilar el APK.
 
 ## Actualizaciones
 
-El actualizador consulta las publicaciones de este repositorio:
-
-https://github.com/salgadomartin107-art/MiTube-TV/releases
-
-El nombre esperado del archivo APK es:
-
-`MiTube-TV-x86_64.apk`
+Las actualizaciones automáticas están desactivadas: la app no busca versiones nuevas.
+Para actualizar hay que instalar manualmente el APK publicado en Releases.
 
 ## Descargas
 
